@@ -15,7 +15,6 @@
 - **Prédiction des retards de trains** (projet de fin d'études, en cours) : application qui prévient les usagers en cas de risque élevé de retard, à partir des retards passés, de la météo et des vacances. Projet d'équipe.
 - [**gestionnaire-tournoi-python**](https://github.com/GregoireMoncet/gestionnaire-tournoi-python) : application console de gestion de tournoi (classement, statistiques, tri manuel, recherches, récursivité).
 - [**gomoku-ia**](https://github.com/GregoireMoncet/gomoku-ia) : intelligence artificielle du jeu de Gomoku en Python (Minimax et élagage alpha-bêta), projet de groupe.
-- **Hackathon** (déc. 2026) : prévention des risques climatiques en logement collectif par l'IA, équipe classée parmi les 8 meilleures.
 
 ## Me contacter
 
