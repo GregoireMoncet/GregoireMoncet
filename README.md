@@ -12,6 +12,7 @@
 ## Projets
 
 - [**spotify_predictor**](https://github.com/Lautardr/spotify_predictor) : prédiction de la durée d'un titre au Billboard Hot 100 à partir de ses caractéristiques audio Spotify (29 383 titres, 4 modèles comparés, Random Forest retenu). Projet de groupe, terminé.
+- [**projet_banque (KampusBank)**](https://github.com/GregoireMoncet/projet_banque) : application de gestion bancaire en Python avec interface Tkinter (MVC), programmation orientée objet, architecture en couches, persistance JSON ou MySQL et tests pytest. Projet de groupe, terminé.
 - **Prédiction des retards de trains** (projet de fin d'études, en cours) : application qui prévient les usagers en cas de risque élevé de retard, à partir des retards passés, de la météo et des vacances. Projet d'équipe.
 - [**assistant-ia-docker**](https://github.com/GregoireMoncet/assistant-ia-docker) : assistant IA qui tourne en local (Llama 3.2 via Ollama, interface Streamlit), déployé en 2 conteneurs avec Docker Compose : volume persistant, healthcheck, gestion des erreurs.
 - [**gestionnaire-tournoi-python**](https://github.com/GregoireMoncet/gestionnaire-tournoi-python) : application console de gestion de tournoi (classement, statistiques, tri manuel, recherches, récursivité).
